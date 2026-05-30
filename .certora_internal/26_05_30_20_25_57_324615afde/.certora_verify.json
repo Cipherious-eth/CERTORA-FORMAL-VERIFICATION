@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "MulDivUp",
+    "specfile": "specs/mulDivUp.spec",
+    "specfileOrigRelpath": "specs/mulDivUp.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

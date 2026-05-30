@@ -23,16 +23,15 @@ rule mulDivUp_revertsOnDivisionByZero() {
     uint256 x;
     uint256 y;
     uint256 denominator;
-    require((x * y) < max_uint256, "overflow");
+
     mathint result = mulDivUp@withrevert(x, y, denominator);
-    assert lastReverted;
+    assert (denominator == 0) => lastReverted;
 }
 
 rule mulDivUp_revertsOnOverflow() {
     uint256 x;
     uint256 y;
     uint256 denominator;
-    require(denominator == 0, "illegal operation");
     mathint result = mulDivUp@withrevert(x, y, denominator);
-    assert lastReverted;
+    assert (x * y) > max_uint256 => lastReverted;
 }
