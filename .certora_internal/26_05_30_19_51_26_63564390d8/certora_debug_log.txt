@@ -1,0 +1,59 @@
+Saving last configuration file to .certora_internal/26_05_30_19_51_26_63564390d8/run.conf
+Failed to find the latest package version of certora-cli. Local version is 8.13.1
+There is no TAC file. Going to script CertoraProver/certoraBuild.py to main_with_args()
+main build cache key computed based on {'files': ['contracts/MulDivUp.sol'], 'package_version_for_build_cache': 'certora-cli 8.13.1', 'packages_path': 'node_modules', 'solc': 'solc', 'solc_allow_path': 'contracts', 'test_condition': 'True'}
+Creating dir /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_config
+In /home/cipheriousxyz/certora-counter/specs/mulDivUp.spec, found the imports: []
+copying spec file /home/cipheriousxyz/certora-counter/specs/mulDivUp.spec to /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/.0_mulDivUp.spec.spec
+writing /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_verify.json
+
+building file contracts/MulDivUp.sol
+Running cmd solc --version
+stdout, stderr = .certora_internal/26_05_30_19_51_26_63564390d8/.certora_config/version_check_solc.stdout, .certora_internal/26_05_30_19_51_26_63564390d8/.certora_config/version_check_solc.stderr
+Exitcode 0
+Solc run solc --version time: 0.3481
+Running cmd solc -o ".certora_internal/26_05_30_19_51_26_63564390d8/.certora_config/MulDivUp.sol_0/" --overwrite --allow-paths "contracts",. --standard-json
+stdout, stderr = .certora_internal/26_05_30_19_51_26_63564390d8/.certora_config/MulDivUp.sol_0.standard.stdout.json, .certora_internal/26_05_30_19_51_26_63564390d8/.certora_config/MulDivUp.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/26_05_30_19_51_26_63564390d8/.certora_config/MulDivUp.sol_0/" --overwrite --allow-paths "contracts",. --standard-json time: 0.3816
+reading standard json data from .certora_internal/26_05_30_19_51_26_63564390d8/.certora_config/MulDivUp.sol_0.standard.stdout.json
+collecting worklist for /home/cipheriousxyz/certora-counter/contracts/MulDivUp.sol
+Processing dependencies from file /home/cipheriousxyz/certora-counter/contracts/MulDivUp.sol
+available keys: dict_keys(['/home/cipheriousxyz/certora-counter/contracts/MulDivUp.sol'])
+Contracts in MulDivUp.sol_0 (file contracts/MulDivUp.sol): ['MulDivUp']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587200, '/home/cipheriousxyz/certora-counter/contracts/MulDivUp.sol:MulDivUp')]
+Report source list={0: 'contracts/MulDivUp.sol'}
+Finding report source file, abs path /home/cipheriousxyz/certora-counter/contracts/MulDivUp.sol relative to /home/cipheriousxyz/certora-counter
+Working on contract MulDivUp
+Working on contract MulDivUp
+For contracts of primary MulDivUp
+finding primary contract address of /home/cipheriousxyz/certora-counter/contracts/MulDivUp.sol:MulDivUp in [(274184521717934524641157099916833587200, '/home/cipheriousxyz/certora-counter/contracts/MulDivUp.sol:MulDivUp')]
+Contracts in SDC MulDivUp.sol_0: ['MulDivUp']
+Building source tree
+Copying /home/cipheriousxyz/certora-counter/specs/mulDivUp.spec to .certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/specs/mulDivUp.spec
+Copying /home/cipheriousxyz/certora-counter/contracts/MulDivUp.sol to .certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/contracts/MulDivUp.sol
+Report source list={0: 'contracts/MulDivUp.sol'}
+Backing up current .certora_sources to .certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/.pre_autofinders.0
+Running cmd solc -o ".certora_internal/26_05_30_19_51_26_63564390d8/.certora_config/MulDivUp.sol_0/" --overwrite --allow-paths "/home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/contracts",. --standard-json
+stdout, stderr = .certora_internal/26_05_30_19_51_26_63564390d8/.certora_config/MulDivUp.sol_0.standard.stdout.json, .certora_internal/26_05_30_19_51_26_63564390d8/.certora_config/MulDivUp.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/26_05_30_19_51_26_63564390d8/.certora_config/MulDivUp.sol_0/" --overwrite --allow-paths "/home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/contracts",. --standard-json time: 0.3748
+reading standard json data from .certora_internal/26_05_30_19_51_26_63564390d8/.certora_config/MulDivUp.sol_0.standard.stdout.json
+collecting worklist for /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/contracts/MulDivUp.sol
+Processing dependencies from file /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/contracts/MulDivUp.sol
+available keys: dict_keys(['/home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/contracts/MulDivUp.sol'])
+Contracts in MulDivUp.sol_0 (file .certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/contracts/MulDivUp.sol): ['MulDivUp']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587201, '/home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/contracts/MulDivUp.sol:MulDivUp')]
+Report source list={0: 'contracts/MulDivUp.sol'}
+Finding report source file, abs path /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/contracts/MulDivUp.sol relative to .certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources
+Working on contract MulDivUp
+Working on contract MulDivUp
+For contracts of primary MulDivUp
+finding primary contract address of /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/contracts/MulDivUp.sol:MulDivUp in [(274184521717934524641157099916833587201, '/home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/contracts/MulDivUp.sol:MulDivUp')]
+Contracts in SDC MulDivUp.sol_0: ['MulDivUp']
+Backing up instrumented .certora_sources to .certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/.post_autofinders.0
+Rolling back .certora_sources to .certora_internal/26_05_30_19_51_26_63564390d8/.certora_sources/.pre_autofinders.0 version
+Libraries to add = []
+writing file /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_build.json
+writing file /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_build_output_props.json
+writing /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_19_51_26_63564390d8/.certora_verify.json
