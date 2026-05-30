@@ -1,0 +1,58 @@
+Saving last configuration file to .certora_internal/26_05_30_03_02_08_47039310df/run.conf
+There is no TAC file. Going to script CertoraProver/certoraBuild.py to main_with_args()
+main build cache key computed based on {'files': ['contracts/Mod.sol'], 'package_version_for_build_cache': 'certora-cli 8.13.1', 'packages_path': 'node_modules', 'solc': 'solc', 'solc_allow_path': 'contracts', 'test_condition': 'True'}
+Creating dir /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_config
+In /home/cipheriousxyz/certora-counter/specs/mod.spec, found the imports: []
+copying spec file /home/cipheriousxyz/certora-counter/specs/mod.spec to /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/.0_mod.spec.spec
+writing /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_verify.json
+
+building file contracts/Mod.sol
+Running cmd solc --version
+stdout, stderr = .certora_internal/26_05_30_03_02_08_47039310df/.certora_config/version_check_solc.stdout, .certora_internal/26_05_30_03_02_08_47039310df/.certora_config/version_check_solc.stderr
+Exitcode 0
+Solc run solc --version time: 0.3963
+Running cmd solc -o ".certora_internal/26_05_30_03_02_08_47039310df/.certora_config/Mod.sol_0/" --overwrite --allow-paths "contracts",. --standard-json
+stdout, stderr = .certora_internal/26_05_30_03_02_08_47039310df/.certora_config/Mod.sol_0.standard.stdout.json, .certora_internal/26_05_30_03_02_08_47039310df/.certora_config/Mod.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/26_05_30_03_02_08_47039310df/.certora_config/Mod.sol_0/" --overwrite --allow-paths "contracts",. --standard-json time: 0.4153
+reading standard json data from .certora_internal/26_05_30_03_02_08_47039310df/.certora_config/Mod.sol_0.standard.stdout.json
+collecting worklist for /home/cipheriousxyz/certora-counter/contracts/Mod.sol
+Processing dependencies from file /home/cipheriousxyz/certora-counter/contracts/Mod.sol
+available keys: dict_keys(['/home/cipheriousxyz/certora-counter/contracts/Mod.sol'])
+Contracts in Mod.sol_0 (file contracts/Mod.sol): ['Mod']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587200, '/home/cipheriousxyz/certora-counter/contracts/Mod.sol:Mod')]
+Report source list={0: 'contracts/Mod.sol'}
+Finding report source file, abs path /home/cipheriousxyz/certora-counter/contracts/Mod.sol relative to /home/cipheriousxyz/certora-counter
+Working on contract Mod
+Working on contract Mod
+For contracts of primary Mod
+finding primary contract address of /home/cipheriousxyz/certora-counter/contracts/Mod.sol:Mod in [(274184521717934524641157099916833587200, '/home/cipheriousxyz/certora-counter/contracts/Mod.sol:Mod')]
+Contracts in SDC Mod.sol_0: ['Mod']
+Building source tree
+Copying /home/cipheriousxyz/certora-counter/contracts/Mod.sol to .certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/contracts/Mod.sol
+Copying /home/cipheriousxyz/certora-counter/specs/mod.spec to .certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/specs/mod.spec
+Report source list={0: 'contracts/Mod.sol'}
+Backing up current .certora_sources to .certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/.pre_autofinders.0
+Running cmd solc -o ".certora_internal/26_05_30_03_02_08_47039310df/.certora_config/Mod.sol_0/" --overwrite --allow-paths "/home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/contracts",. --standard-json
+stdout, stderr = .certora_internal/26_05_30_03_02_08_47039310df/.certora_config/Mod.sol_0.standard.stdout.json, .certora_internal/26_05_30_03_02_08_47039310df/.certora_config/Mod.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/26_05_30_03_02_08_47039310df/.certora_config/Mod.sol_0/" --overwrite --allow-paths "/home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/contracts",. --standard-json time: 0.4314
+reading standard json data from .certora_internal/26_05_30_03_02_08_47039310df/.certora_config/Mod.sol_0.standard.stdout.json
+collecting worklist for /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/contracts/Mod.sol
+Processing dependencies from file /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/contracts/Mod.sol
+available keys: dict_keys(['/home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/contracts/Mod.sol'])
+Contracts in Mod.sol_0 (file .certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/contracts/Mod.sol): ['Mod']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587201, '/home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/contracts/Mod.sol:Mod')]
+Report source list={0: 'contracts/Mod.sol'}
+Finding report source file, abs path /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/contracts/Mod.sol relative to .certora_internal/26_05_30_03_02_08_47039310df/.certora_sources
+Working on contract Mod
+Working on contract Mod
+For contracts of primary Mod
+finding primary contract address of /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/contracts/Mod.sol:Mod in [(274184521717934524641157099916833587201, '/home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/contracts/Mod.sol:Mod')]
+Contracts in SDC Mod.sol_0: ['Mod']
+Backing up instrumented .certora_sources to .certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/.post_autofinders.0
+Rolling back .certora_sources to .certora_internal/26_05_30_03_02_08_47039310df/.certora_sources/.pre_autofinders.0 version
+Libraries to add = []
+writing file /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_build.json
+writing file /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_build_output_props.json
+writing /home/cipheriousxyz/certora-counter/.certora_internal/26_05_30_03_02_08_47039310df/.certora_verify.json

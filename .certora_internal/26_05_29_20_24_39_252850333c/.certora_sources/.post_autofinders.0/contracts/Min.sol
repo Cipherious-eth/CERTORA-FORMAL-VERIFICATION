@@ -1,0 +1,14 @@
+//SPDX-License-Identifier: MIT
+pragma solidity 0.8.25;
+
+contract Min {
+    /// @dev Returns the minimum of `x` and `y`.
+    ///This one is an exercise that certora course gave.
+    function min(uint256 x, uint256 y) external pure returns (uint256 z) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            z := xor(x, mul(xor(x, y), lt(y, x)))
+        }
+    }
+}
+

@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "Add",
+    "specfile": "specs/add.spec",
+    "specfileOrigRelpath": "specs/add.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

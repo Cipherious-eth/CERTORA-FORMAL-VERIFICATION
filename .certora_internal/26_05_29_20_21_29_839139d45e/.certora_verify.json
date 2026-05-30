@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "Min",
+    "specfile": "specs/min.spec",
+    "specfileOrigRelpath": "specs/min.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "Max",
+    "specfile": "specs/max.spec",
+    "specfileOrigRelpath": "specs/max.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

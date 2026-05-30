@@ -1,0 +1,58 @@
+Saving last configuration file to .certora_internal/26_05_29_20_43_37_290250a15f/run.conf
+There is no TAC file. Going to script CertoraProver/certoraBuild.py to main_with_args()
+main build cache key computed based on {'files': ['contracts/ZeroFloorSub.sol'], 'package_version_for_build_cache': 'certora-cli 8.13.1', 'packages_path': 'node_modules', 'solc': 'solc', 'solc_allow_path': 'contracts', 'test_condition': 'True'}
+Creating dir /home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_config
+In /home/cipheriousxyz/certora-counter/specs/zeroFloorSub.spec, found the imports: []
+copying spec file /home/cipheriousxyz/certora-counter/specs/zeroFloorSub.spec to /home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/.0_zeroFloorSub.spec.spec
+writing /home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_verify.json
+
+building file contracts/ZeroFloorSub.sol
+Running cmd solc --version
+stdout, stderr = .certora_internal/26_05_29_20_43_37_290250a15f/.certora_config/version_check_solc.stdout, .certora_internal/26_05_29_20_43_37_290250a15f/.certora_config/version_check_solc.stderr
+Exitcode 0
+Solc run solc --version time: 0.2242
+Running cmd solc -o ".certora_internal/26_05_29_20_43_37_290250a15f/.certora_config/ZeroFloorSub.sol_0/" --overwrite --allow-paths "contracts",. --standard-json
+stdout, stderr = .certora_internal/26_05_29_20_43_37_290250a15f/.certora_config/ZeroFloorSub.sol_0.standard.stdout.json, .certora_internal/26_05_29_20_43_37_290250a15f/.certora_config/ZeroFloorSub.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/26_05_29_20_43_37_290250a15f/.certora_config/ZeroFloorSub.sol_0/" --overwrite --allow-paths "contracts",. --standard-json time: 0.2305
+reading standard json data from .certora_internal/26_05_29_20_43_37_290250a15f/.certora_config/ZeroFloorSub.sol_0.standard.stdout.json
+collecting worklist for /home/cipheriousxyz/certora-counter/contracts/ZeroFloorSub.sol
+Processing dependencies from file /home/cipheriousxyz/certora-counter/contracts/ZeroFloorSub.sol
+available keys: dict_keys(['/home/cipheriousxyz/certora-counter/contracts/ZeroFloorSub.sol'])
+Contracts in ZeroFloorSub.sol_0 (file contracts/ZeroFloorSub.sol): ['ZeroFloorSub']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587200, '/home/cipheriousxyz/certora-counter/contracts/ZeroFloorSub.sol:ZeroFloorSub')]
+Report source list={0: 'contracts/ZeroFloorSub.sol'}
+Finding report source file, abs path /home/cipheriousxyz/certora-counter/contracts/ZeroFloorSub.sol relative to /home/cipheriousxyz/certora-counter
+Working on contract ZeroFloorSub
+Working on contract ZeroFloorSub
+For contracts of primary ZeroFloorSub
+finding primary contract address of /home/cipheriousxyz/certora-counter/contracts/ZeroFloorSub.sol:ZeroFloorSub in [(274184521717934524641157099916833587200, '/home/cipheriousxyz/certora-counter/contracts/ZeroFloorSub.sol:ZeroFloorSub')]
+Contracts in SDC ZeroFloorSub.sol_0: ['ZeroFloorSub']
+Building source tree
+Copying /home/cipheriousxyz/certora-counter/specs/zeroFloorSub.spec to .certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/specs/zeroFloorSub.spec
+Copying /home/cipheriousxyz/certora-counter/contracts/ZeroFloorSub.sol to .certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/contracts/ZeroFloorSub.sol
+Report source list={0: 'contracts/ZeroFloorSub.sol'}
+Backing up current .certora_sources to .certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/.pre_autofinders.0
+Running cmd solc -o ".certora_internal/26_05_29_20_43_37_290250a15f/.certora_config/ZeroFloorSub.sol_0/" --overwrite --allow-paths "/home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/contracts",. --standard-json
+stdout, stderr = .certora_internal/26_05_29_20_43_37_290250a15f/.certora_config/ZeroFloorSub.sol_0.standard.stdout.json, .certora_internal/26_05_29_20_43_37_290250a15f/.certora_config/ZeroFloorSub.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/26_05_29_20_43_37_290250a15f/.certora_config/ZeroFloorSub.sol_0/" --overwrite --allow-paths "/home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/contracts",. --standard-json time: 0.2404
+reading standard json data from .certora_internal/26_05_29_20_43_37_290250a15f/.certora_config/ZeroFloorSub.sol_0.standard.stdout.json
+collecting worklist for /home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/contracts/ZeroFloorSub.sol
+Processing dependencies from file /home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/contracts/ZeroFloorSub.sol
+available keys: dict_keys(['/home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/contracts/ZeroFloorSub.sol'])
+Contracts in ZeroFloorSub.sol_0 (file .certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/contracts/ZeroFloorSub.sol): ['ZeroFloorSub']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587201, '/home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/contracts/ZeroFloorSub.sol:ZeroFloorSub')]
+Report source list={0: 'contracts/ZeroFloorSub.sol'}
+Finding report source file, abs path /home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/contracts/ZeroFloorSub.sol relative to .certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources
+Working on contract ZeroFloorSub
+Working on contract ZeroFloorSub
+For contracts of primary ZeroFloorSub
+finding primary contract address of /home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/contracts/ZeroFloorSub.sol:ZeroFloorSub in [(274184521717934524641157099916833587201, '/home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/contracts/ZeroFloorSub.sol:ZeroFloorSub')]
+Contracts in SDC ZeroFloorSub.sol_0: ['ZeroFloorSub']
+Backing up instrumented .certora_sources to .certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/.post_autofinders.0
+Rolling back .certora_sources to .certora_internal/26_05_29_20_43_37_290250a15f/.certora_sources/.pre_autofinders.0 version
+Libraries to add = []
+writing file /home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_build.json
+writing file /home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_build_output_props.json
+writing /home/cipheriousxyz/certora-counter/.certora_internal/26_05_29_20_43_37_290250a15f/.certora_verify.json

@@ -1,0 +1,13 @@
+{
+    "topics": [
+        {
+            "name": "type_check",
+            "messages": [
+                {
+                    "message": "Error in spec file (maths.spec:9:21): Syntax error: unexpected token near `withRevert`",
+                    "location": []
+                }
+            ]
+        }
+    ]
+}

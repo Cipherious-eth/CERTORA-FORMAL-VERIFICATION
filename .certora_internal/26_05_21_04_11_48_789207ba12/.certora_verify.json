@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "Math",
+    "specfile": "specs/maths.spec",
+    "specfileOrigRelpath": "specs/maths.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

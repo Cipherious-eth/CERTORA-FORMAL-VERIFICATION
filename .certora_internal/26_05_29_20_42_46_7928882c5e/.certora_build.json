@@ -1,0 +1,287 @@
+{
+    "ZeroFloorSub_00000000ce4604a0000000000000000000000001": {
+        "contracts": [
+            {
+                "address": "00000000ce4604a0000000000000000000000001",
+                "allMethods": [
+                    {
+                        "contractName": "ZeroFloorSub",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "zeroFloorSub",
+                        "notpayable": true,
+                        "originalFile": null,
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "0",
+                        "sourceBytes": null,
+                        "stateMutability": "pure",
+                        "visibility": "internal",
+                        "vyper_metadata": null
+                    },
+                    {
+                        "contractName": "ZeroFloorSub",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "zeroFloorSub_external_harness",
+                        "notpayable": true,
+                        "originalFile": null,
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "6dfbce41",
+                        "sourceBytes": null,
+                        "stateMutability": "pure",
+                        "visibility": "external",
+                        "vyper_metadata": null
+                    }
+                ],
+                "bytecode": "608060405234801561000f575f80fd5b5060043610610029575f3560e01c80636dfbce411461002d575b5f80fd5b6100476004803603810190610042919061014a565b61005d565b6040516100549190610197565b60405180910390f35b5f6100688383610070565b905092915050565b5f64f196e500007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0000000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000060015281830382841102905092915050565b5f80fd5b5f819050919050565b61012981610117565b8114610133575f80fd5b50565b5f8135905061014481610120565b92915050565b5f80604083850312156101605761015f610113565b5b5f61016d85828601610136565b925050602061017e85828601610136565b9150509250929050565b61019181610117565b82525050565b5f6020820190506101aa5f830184610188565b9291505056fea264697066735822122021799253e36085b5a053923531b39242bf3dd5770f510a70fcd0f7ea7fcf669d64736f6c63430008190033",
+                "compilerName": "solc",
+                "compilerParameters": {
+                    "optimizerOn": false,
+                    "optimizerRuns": null,
+                    "type": "SolcParameters",
+                    "viaIR": false
+                },
+                "compilerVersion": "0.8.25",
+                "constructorBytecode": "6080604052348015600e575f80fd5b506101e68061001c5f395ff3fe608060405234801561000f575f80fd5b5060043610610029575f3560e01c80636dfbce411461002d575b5f80fd5b6100476004803603810190610042919061014a565b61005d565b6040516100549190610197565b60405180910390f35b5f6100688383610070565b905092915050565b5f64f196e500007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0000000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000060015281830382841102905092915050565b5f80fd5b5f819050919050565b61012981610117565b8114610133575f80fd5b50565b5f8135905061014481610120565b92915050565b5f80604083850312156101605761015f610113565b5b5f61016d85828601610136565b925050602061017e85828601610136565b9150509250929050565b61019181610117565b82525050565b5f6020820190506101aa5f830184610188565b9291505056fea264697066735822122021799253e36085b5a053923531b39242bf3dd5770f510a70fcd0f7ea7fcf669d64736f6c63430008190033",
+                "constructorSrcmap": "56:770:0:-:0;;;;;;;;;;;;;;;;;;;",
+                "extensionContracts": [],
+                "file": "contracts/ZeroFloorSub.sol",
+                "immutables": [],
+                "internalFuncs": [
+                    {
+                        "contractName": "ZeroFloorSub",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "zeroFloorSub",
+                        "notpayable": true,
+                        "originalFile": null,
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "0",
+                        "sourceBytes": null,
+                        "stateMutability": "pure",
+                        "visibility": "internal",
+                        "vyper_metadata": null
+                    }
+                ],
+                "internalFunctionHarnesses": {
+                    "zeroFloorSub": "zeroFloorSub_external_harness"
+                },
+                "internalFunctionStarts": [
+                    288,
+                    392,
+                    330,
+                    112,
+                    275,
+                    310,
+                    407,
+                    279,
+                    93
+                ],
+                "internalFunctions": {
+                    "0xf196e50000": {
+                        "canonicalId": "contracts/ZeroFloorSub.sol|ZeroFloorSub",
+                        "declaringContract": "ZeroFloorSub",
+                        "method": {
+                            "contractName": "ZeroFloorSub",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "zeroFloorSub",
+                            "notpayable": true,
+                            "originalFile": "contracts/ZeroFloorSub.sol",
+                            "paramNames": [
+                                "x",
+                                "y"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "0",
+                            "sourceBytes": {
+                                "begin": 149,
+                                "size": 199
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "internal",
+                            "vyper_metadata": null
+                        }
+                    }
+                },
+                "is_static_address": false,
+                "lang": "Solidity",
+                "localAssignments": {},
+                "methods": [
+                    {
+                        "contractName": "ZeroFloorSub",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "zeroFloorSub_external_harness",
+                        "notpayable": true,
+                        "originalFile": null,
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "6dfbce41",
+                        "sourceBytes": null,
+                        "stateMutability": "pure",
+                        "visibility": "external",
+                        "vyper_metadata": null
+                    }
+                ],
+                "name": "ZeroFloorSub",
+                "original_file": "contracts/ZeroFloorSub.sol",
+                "solidityTypes": [],
+                "sourceBytes": {
+                    "begin": 56,
+                    "size": 294
+                },
+                "srcmap": "56:770:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;701:123;;;;;;;;;;;;;:::i;:::-;;:::i;:::-;;;;;;;:::i;:::-;;;;;;;;;785:7;803:18;816:1;819;803:12;:18::i;:::-;796:25;;701:123;;;;:::o;149:551::-;216:9;330:13;262:66;255:89;420:1;352:66;345:77;498:1;430:66;423:77;576:1;508:66;501:77;681:1;678;674:9;670:1;667;664:8;660:24;655:29;;149:551;;;;:::o;88:117:1:-;197:1;194;187:12;334:77;371:7;400:5;389:16;;334:77;;;:::o;417:122::-;490:24;508:5;490:24;:::i;:::-;483:5;480:35;470:63;;529:1;526;519:12;470:63;417:122;:::o;545:139::-;591:5;629:6;616:20;607:29;;645:33;672:5;645:33;:::i;:::-;545:139;;;;:::o;690:474::-;758:6;766;815:2;803:9;794:7;790:23;786:32;783:119;;;821:79;;:::i;:::-;783:119;941:1;966:53;1011:7;1002:6;991:9;987:22;966:53;:::i;:::-;956:63;;912:117;1068:2;1094:53;1139:7;1130:6;1119:9;1115:22;1094:53;:::i;:::-;1084:63;;1039:118;690:474;;;;;:::o;1170:118::-;1257:24;1275:5;1257:24;:::i;:::-;1252:3;1245:37;1170:118;;:::o;1294:222::-;1387:4;1425:2;1414:9;1410:18;1402:26;;1438:71;1506:1;1495:9;1491:17;1482:6;1438:71;:::i;:::-;1294:222;;;;:::o",
+                "storageLayout": {
+                    "storage": [],
+                    "types": null
+                },
+                "transientStorageLayout": null,
+                "varmap": ""
+            }
+        ],
+        "legacyStructLinking": {},
+        "library_addresses": [],
+        "origSourceDir": ".pre_autofinders.0",
+        "primary_contract": "ZeroFloorSub",
+        "primary_contract_address": "00000000ce4604a0000000000000000000000001",
+        "prototypeFor": [],
+        "sdc_name": "ZeroFloorSub.sol_0",
+        "sourceDir": ".post_autofinders.0",
+        "srclist": {
+            "0": "contracts/ZeroFloorSub.sol"
+        },
+        "state": {},
+        "structLinkingInfo": {}
+    }
+}

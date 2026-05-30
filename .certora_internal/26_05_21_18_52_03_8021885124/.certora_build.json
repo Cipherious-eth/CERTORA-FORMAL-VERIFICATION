@@ -1,0 +1,159 @@
+{
+    "Average_00000000ce4604a0000000000000000000000001": {
+        "contracts": [
+            {
+                "address": "00000000ce4604a0000000000000000000000001",
+                "allMethods": [
+                    {
+                        "contractName": "Average",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "average",
+                        "notpayable": true,
+                        "originalFile": "contracts/Average.sol",
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "2b7423ab",
+                        "sourceBytes": {
+                            "begin": 96,
+                            "size": 140
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "external",
+                        "vyper_metadata": null
+                    }
+                ],
+                "bytecode": "608060405234801561000f575f80fd5b5060043610610029575f3560e01c80632b7423ab1461002d575b5f80fd5b610047600480360381019061004291906100b1565b61005d565b60405161005491906100fe565b60405180910390f35b5f60028284018161007157610070610117565b5b04905092915050565b5f80fd5b5f819050919050565b6100908161007e565b811461009a575f80fd5b50565b5f813590506100ab81610087565b92915050565b5f80604083850312156100c7576100c661007a565b5b5f6100d48582860161009d565b92505060206100e58582860161009d565b9150509250929050565b6100f88161007e565b82525050565b5f6020820190506101115f8301846100ef565b92915050565b7f4e487b71000000000000000000000000000000000000000000000000000000005f52601260045260245ffdfea2646970667358221220b67a15d4bb434e56080d1a4f05d2c9edfb5f4d8a4ac81c9140529532801eabad64736f6c63430008190033",
+                "compilerName": "solc",
+                "compilerParameters": {
+                    "optimizerOn": false,
+                    "optimizerRuns": null,
+                    "type": "SolcParameters",
+                    "viaIR": false
+                },
+                "compilerVersion": "0.8.25",
+                "constructorBytecode": "6080604052348015600e575f80fd5b5061017a8061001c5f395ff3fe608060405234801561000f575f80fd5b5060043610610029575f3560e01c80632b7423ab1461002d575b5f80fd5b610047600480360381019061004291906100b1565b61005d565b60405161005491906100fe565b60405180910390f35b5f60028284018161007157610070610117565b5b04905092915050565b5f80fd5b5f819050919050565b6100908161007e565b811461009a575f80fd5b50565b5f813590506100ab81610087565b92915050565b5f80604083850312156100c7576100c661007a565b5b5f6100d48582860161009d565b92505060206100e58582860161009d565b9150509250929050565b6100f88161007e565b82525050565b5f6020820190506101115f8301846100ef565b92915050565b7f4e487b71000000000000000000000000000000000000000000000000000000005f52601260045260245ffdfea2646970667358221220b67a15d4bb434e56080d1a4f05d2c9edfb5f4d8a4ac81c9140529532801eabad64736f6c63430008190033",
+                "constructorSrcmap": "56:182:0:-:0;;;;;;;;;;;;;;;;;;;",
+                "extensionContracts": [],
+                "file": "contracts/Average.sol",
+                "immutables": [],
+                "internalFuncs": [],
+                "internalFunctionHarnesses": {},
+                "internalFunctionStarts": [
+                    122,
+                    135,
+                    239,
+                    177,
+                    157,
+                    279,
+                    126,
+                    93,
+                    254
+                ],
+                "internalFunctions": {},
+                "is_static_address": false,
+                "lang": "Solidity",
+                "localAssignments": {},
+                "methods": [
+                    {
+                        "contractName": "Average",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "average",
+                        "notpayable": true,
+                        "originalFile": "contracts/Average.sol",
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "2b7423ab",
+                        "sourceBytes": {
+                            "begin": 96,
+                            "size": 140
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "external",
+                        "vyper_metadata": null
+                    }
+                ],
+                "name": "Average",
+                "original_file": "contracts/Average.sol",
+                "solidityTypes": [],
+                "sourceBytes": {
+                    "begin": 56,
+                    "size": 182
+                },
+                "srcmap": "56:182:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;96:140;;;;;;;;;;;;;:::i;:::-;;:::i;:::-;;;;;;;:::i;:::-;;;;;;;;;158:7;218:1;213;209;:5;208:11;;;;;:::i;:::-;;;201:18;;96:140;;;;:::o;88:117:1:-;197:1;194;187:12;334:77;371:7;400:5;389:16;;334:77;;;:::o;417:122::-;490:24;508:5;490:24;:::i;:::-;483:5;480:35;470:63;;529:1;526;519:12;470:63;417:122;:::o;545:139::-;591:5;629:6;616:20;607:29;;645:33;672:5;645:33;:::i;:::-;545:139;;;;:::o;690:474::-;758:6;766;815:2;803:9;794:7;790:23;786:32;783:119;;;821:79;;:::i;:::-;783:119;941:1;966:53;1011:7;1002:6;991:9;987:22;966:53;:::i;:::-;956:63;;912:117;1068:2;1094:53;1139:7;1130:6;1119:9;1115:22;1094:53;:::i;:::-;1084:63;;1039:118;690:474;;;;;:::o;1170:118::-;1257:24;1275:5;1257:24;:::i;:::-;1252:3;1245:37;1170:118;;:::o;1294:222::-;1387:4;1425:2;1414:9;1410:18;1402:26;;1438:71;1506:1;1495:9;1491:17;1482:6;1438:71;:::i;:::-;1294:222;;;;:::o;1522:180::-;1570:77;1567:1;1560:88;1667:4;1664:1;1657:15;1691:4;1688:1;1681:15",
+                "storageLayout": {
+                    "storage": [],
+                    "types": null
+                },
+                "transientStorageLayout": null,
+                "varmap": ""
+            }
+        ],
+        "legacyStructLinking": {},
+        "library_addresses": [],
+        "origSourceDir": ".pre_autofinders.0",
+        "primary_contract": "Average",
+        "primary_contract_address": "00000000ce4604a0000000000000000000000001",
+        "prototypeFor": [],
+        "sdc_name": "Average.sol_0",
+        "sourceDir": ".post_autofinders.0",
+        "srclist": {
+            "0": "contracts/Average.sol"
+        },
+        "state": {},
+        "structLinkingInfo": {}
+    }
+}

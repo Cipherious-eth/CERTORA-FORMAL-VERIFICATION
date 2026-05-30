@@ -1,0 +1,12 @@
+Saving last configuration file to .certora_internal/26_05_21_04_16_50_559169b9c5/run.conf
+There is no TAC file. Going to script CertoraProver/certoraBuild.py to main_with_args()
+main build cache key computed based on {'files': ['contracts/Maths.sol:Math'], 'package_version_for_build_cache': 'certora-cli 8.13.1', 'packages_path': 'node_modules', 'solc': 'solc', 'solc_allow_path': 'contracts', 'test_condition': 'True'}
+Creating dir /home/cipheriousxyz/certora-counter/.certora_internal/26_05_21_04_16_50_559169b9c5/.certora_config
+In /home/cipheriousxyz/certora-counter/specs/maths.spec, found the imports: []
+copying spec file /home/cipheriousxyz/certora-counter/specs/maths.spec to /home/cipheriousxyz/certora-counter/.certora_internal/26_05_21_04_16_50_559169b9c5/.certora_sources/.0_maths.spec.spec
+writing /home/cipheriousxyz/certora-counter/.certora_internal/26_05_21_04_16_50_559169b9c5/.certora_verify.json
+Failed to run Certora Prover typechecker locally.
+Please check the errors below for problems in the specifications (.spec files) or the prover_args defined in the .conf file.
+[main] ERROR ALWAYS - Found errors in specs/maths.spec:
+[main] ERROR ALWAYS - Error in spec file (maths.spec:9:21): Syntax error: unexpected token near `withRevert`
+build failed

@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "Average",
+    "specfile": "specs/average.spec",
+    "specfileOrigRelpath": "specs/average.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

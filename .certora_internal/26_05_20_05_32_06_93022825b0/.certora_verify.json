@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "Counter",
+    "specfile": "specs/counter.spec",
+    "specfileOrigRelpath": "specs/counter.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

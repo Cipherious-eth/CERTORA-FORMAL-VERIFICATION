@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "ZeroFloorSub",
+    "specfile": "specs/zeroFloorSub.spec",
+    "specfileOrigRelpath": "specs/zeroFloorSub.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}
