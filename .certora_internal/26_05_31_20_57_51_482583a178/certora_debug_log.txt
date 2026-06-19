@@ -1,0 +1,62 @@
+Saving last configuration file to .certora_internal/26_05_31_20_57_51_482583a178/run.conf
+There is no TAC file. Going to script CertoraProver/certoraBuild.py to main_with_args()
+main build cache key computed based on {'files': ['contracts/RareTokenBurnable.sol'], 'package_version_for_build_cache': 'certora-cli 8.13.1', 'packages_path': 'node_modules', 'solc': 'solc', 'solc_allow_path': 'contracts', 'test_condition': 'True'}
+Creating dir /home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_config
+In /home/cipheriousxyz/certora-counter/specs/rareTokenBurnable.spec, found the imports: []
+copying spec file /home/cipheriousxyz/certora-counter/specs/rareTokenBurnable.spec to /home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/.0_rareTokenBurnable.spec.spec
+writing /home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_verify.json
+
+building file contracts/RareTokenBurnable.sol
+Running cmd solc --version
+stdout, stderr = .certora_internal/26_05_31_20_57_51_482583a178/.certora_config/version_check_solc.stdout, .certora_internal/26_05_31_20_57_51_482583a178/.certora_config/version_check_solc.stderr
+Exitcode 0
+Solc run solc --version time: 0.2446
+Running cmd solc -o ".certora_internal/26_05_31_20_57_51_482583a178/.certora_config/RareTokenBurnable.sol_0/" --overwrite --allow-paths "contracts",. --standard-json
+stdout, stderr = .certora_internal/26_05_31_20_57_51_482583a178/.certora_config/RareTokenBurnable.sol_0.standard.stdout.json, .certora_internal/26_05_31_20_57_51_482583a178/.certora_config/RareTokenBurnable.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/26_05_31_20_57_51_482583a178/.certora_config/RareTokenBurnable.sol_0/" --overwrite --allow-paths "contracts",. --standard-json time: 0.2826
+reading standard json data from .certora_internal/26_05_31_20_57_51_482583a178/.certora_config/RareTokenBurnable.sol_0.standard.stdout.json
+collecting worklist for /home/cipheriousxyz/certora-counter/contracts/RareTokenBurnable.sol
+Processing dependencies from file /home/cipheriousxyz/certora-counter/contracts/RareTokenBurnable.sol
+available keys: dict_keys(['/home/cipheriousxyz/certora-counter/contracts/RareTokenBurnable.sol'])
+Contracts in RareTokenBurnable.sol_0 (file contracts/RareTokenBurnable.sol): ['RareTokenBurnable']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587200, '/home/cipheriousxyz/certora-counter/contracts/RareTokenBurnable.sol:RareTokenBurnable')]
+Report source list={0: 'contracts/RareTokenBurnable.sol'}
+Finding report source file, abs path /home/cipheriousxyz/certora-counter/contracts/RareTokenBurnable.sol relative to /home/cipheriousxyz/certora-counter
+Working on contract RareTokenBurnable
+Working on contract RareTokenBurnable
+For contracts of primary RareTokenBurnable
+finding primary contract address of /home/cipheriousxyz/certora-counter/contracts/RareTokenBurnable.sol:RareTokenBurnable in [(274184521717934524641157099916833587200, '/home/cipheriousxyz/certora-counter/contracts/RareTokenBurnable.sol:RareTokenBurnable')]
+Contracts in SDC RareTokenBurnable.sol_0: ['RareTokenBurnable']
+Building source tree
+Copying /home/cipheriousxyz/certora-counter/contracts/RareTokenBurnable.sol to .certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/contracts/RareTokenBurnable.sol
+Copying /home/cipheriousxyz/certora-counter/specs/rareTokenBurnable.spec to .certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/specs/rareTokenBurnable.spec
+Report source list={0: 'contracts/RareTokenBurnable.sol'}
+Backing up current .certora_sources to .certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/.pre_autofinders.0
+Running cmd solc -o ".certora_internal/26_05_31_20_57_51_482583a178/.certora_config/RareTokenBurnable.sol_0/" --overwrite --allow-paths "/home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/contracts",. --standard-json
+stdout, stderr = .certora_internal/26_05_31_20_57_51_482583a178/.certora_config/RareTokenBurnable.sol_0.standard.stdout.json, .certora_internal/26_05_31_20_57_51_482583a178/.certora_config/RareTokenBurnable.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/26_05_31_20_57_51_482583a178/.certora_config/RareTokenBurnable.sol_0/" --overwrite --allow-paths "/home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/contracts",. --standard-json time: 0.3577
+reading standard json data from .certora_internal/26_05_31_20_57_51_482583a178/.certora_config/RareTokenBurnable.sol_0.standard.stdout.json
+collecting worklist for /home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/contracts/RareTokenBurnable.sol
+Processing dependencies from file /home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/contracts/RareTokenBurnable.sol
+available keys: dict_keys(['/home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/contracts/RareTokenBurnable.sol'])
+Contracts in RareTokenBurnable.sol_0 (file .certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/contracts/RareTokenBurnable.sol): ['RareTokenBurnable']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587201, '/home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/contracts/RareTokenBurnable.sol:RareTokenBurnable')]
+Report source list={0: 'contracts/RareTokenBurnable.sol'}
+Finding report source file, abs path /home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/contracts/RareTokenBurnable.sol relative to .certora_internal/26_05_31_20_57_51_482583a178/.certora_sources
+Working on contract RareTokenBurnable
+Working on contract RareTokenBurnable
+For contracts of primary RareTokenBurnable
+finding primary contract address of /home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/contracts/RareTokenBurnable.sol:RareTokenBurnable in [(274184521717934524641157099916833587201, '/home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/contracts/RareTokenBurnable.sol:RareTokenBurnable')]
+Contracts in SDC RareTokenBurnable.sol_0: ['RareTokenBurnable']
+Backing up instrumented .certora_sources to .certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/.post_autofinders.0
+Rolling back .certora_sources to .certora_internal/26_05_31_20_57_51_482583a178/.certora_sources/.pre_autofinders.0 version
+Libraries to add = []
+writing file /home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_build.json
+writing file /home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_build_output_props.json
+writing /home/cipheriousxyz/certora-counter/.certora_internal/26_05_31_20_57_51_482583a178/.certora_verify.json
+Failed to run Certora Prover typechecker locally.
+Please check the errors below for problems in the specifications (.spec files) or the prover_args defined in the .conf file.
+[main] ERROR ALWAYS - Found errors in specs/rareTokenBurnable.spec:
+[main] ERROR ALWAYS - Error in spec file (rareTokenBurnable.spec:1:83): Variable `isview` has not been declared.

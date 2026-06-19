@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "SetX",
+    "specfile": "specs/setX.spec",
+    "specfileOrigRelpath": "specs/setX.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

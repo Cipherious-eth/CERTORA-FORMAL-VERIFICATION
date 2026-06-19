@@ -35,3 +35,27 @@ rule mulDivUp_revertsOnOverflow() {
     mathint result = mulDivUp@withrevert(x, y, denominator);
     assert (x * y) > max_uint256 => lastReverted;
 }
+
+rule mulDivUp__revertConditions() {
+    uint256 x;
+    uint256 y;
+    uint256 denominator;
+    mathint result = mulDivUp@withrevert(x, y, denominator);
+    assert lastReverted <=> (denominator == 0 || (x * y) > max_uint256);
+}
+
+rule mulDivUp_roundUpUsingBiconditional() {
+    uint256 x;
+    uint256 y;
+    uint256 denominator;
+    mathint result = mulDivUp(x, y, denominator);
+    assert result == ((x * y) / denominator) + 1 <=> ((x * y) % denominator > 0);
+}
+
+rule mulDivUp_noRoundUpUsingBiconditional() {
+    uint256 x;
+    uint256 y;
+    uint256 denominator;
+    mathint result = mulDivUp(x, y, denominator);
+    assert result == ((x * y) / denominator) <=> ((x * y) % denominator == 0);
+}

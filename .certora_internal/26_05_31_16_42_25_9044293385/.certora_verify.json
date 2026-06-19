@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "OwnerCounter",
+    "specfile": "specs/ownerCounter.spec",
+    "specfileOrigRelpath": "specs/ownerCounter.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

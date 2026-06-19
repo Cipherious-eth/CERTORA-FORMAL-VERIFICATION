@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "PayableWhitelist",
+    "specfile": "specs/payableWhitelist.spec",
+    "specfileOrigRelpath": "specs/payableWhitelist.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

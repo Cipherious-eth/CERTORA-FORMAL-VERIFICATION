@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "RareToken",
+    "specfile": "specs/rareToken.spec",
+    "specfileOrigRelpath": "specs/rareToken.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}
