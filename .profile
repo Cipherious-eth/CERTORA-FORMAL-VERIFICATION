@@ -1,3 +1,0 @@
-#certora access key
-export CERTORAKEY=9598739894059ce95d6828d01196f327f0716fc4
-
