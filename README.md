@@ -1,4 +1,4 @@
-## FORMAL_VERIFICATION OF SMART CONTRACTS
+## FORMAL_VERIFICATION_OF_SMART_CONTRACTS
 Formal verification is  a method of verifying mathematically a project or piece of code works the same way as according to its formal specification
 
 **Specification:**
